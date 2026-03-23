@@ -1,0 +1,364 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Feane</title>
+      <link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.8/dist/css/bootstrap.min.css">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/7.0.1/css/all.min.css" integrity="sha512-2SwdPD6INVrV/lHTZbO2nodKhrnDdJK9/kg2XD1r9uGqPo1cUbujc+IYdlYdEErWNu69gVcYgdxlmVmzTWnetw==" crossorigin="anonymous" referrerpolicy="no-referrer" />
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=DM+Sans:ital,opsz,wght@0,9..40,100..1000;1,9..40,100..1000&family=Dancing+Script:wght@400..700&family=Roboto:ital,wght@0,100..900;1,100..900&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/OwlCarousel2/2.3.4/assets/owl.carousel.min.css" />
+    <link rel="stylesheet"href="https://cdnjs.cloudflare.com/ajax/libs/OwlCarousel2/2.3.4/assets/owl.theme.default.min.css" />
+    <style>
+        
+        .body{
+            margin: 0;
+            padding: 0;
+            box-sizing: border-box;
+        }
+        /* .hero_sec{
+            min-height: 100vh;
+            background-image: url(./Images/hero-bg.jpg);
+            background-position: center;
+            background-repeat: no-repeat;
+            background-size: cover;
+        } */
+        .order_online{
+            background-color: #ffbe33;
+            padding: 8px 30px;
+            border-radius: 45px;
+            text-decoration: none;     
+           }
+           .user_option{
+            display: flex;
+            gap: 25px;
+            align-items: center;
+           }
+           .navbar-toggler{
+                background-color: white;
+           }
+
+           /* #navbarSupportedContent{
+            text-align: center;
+            gap: 0;
+           } */
+           #navbarSupportedContent ul li a:hover{
+            background-color: #ffbe33;
+           }
+           .user_option a i:hover{
+            color: #ffbe33;
+           }
+           .navbar-brand span:hover{
+            color: #ffbe33;
+           }
+           .order_online:hover{
+            background-color: #ffbe33a5;
+           }
+
+       .Menu-container{
+                display: flex;
+                flex-direction: column;
+                align-items: center;
+                padding: 25px;
+                justify-content: center;
+            }
+            .nav-pills{
+                display: flex;
+                gap: 35px;
+                margin-top: 25px;
+                
+            }
+            .nav-pills li a{
+                color:#222831;
+            
+            }
+             .nav-pills li{
+                cursor: pointer;
+             }
+            .nav-pills li a:hover{
+                background-color: #222831;
+                border-radius: 5px;
+                color: white;
+                transition: all 0.5s ease;
+            }
+             .card:hover .img-detail img{
+                    transform: scale(1.1);
+                    transition: all 0.7s ease;
+                }
+                .card{
+                    background-color: #212529;
+                    border-radius: 15px;
+                }
+                .card-body{
+                    /* background-color: #212529; */
+                    color: white;
+                    display: flex;
+                    flex-direction: column;
+                    justify-content: space-between;
+                }
+                .img-detail{
+                    width: 100%;
+                }
+                .Menu-items{
+                    display: grid;
+                    grid-template-rows: repeat(3,1fr);
+                    grid-template-columns: repeat(3,1fr);
+                    gap: 35px;
+                    margin:50px 0;
+                   
+                }
+          
+
+        @media (max-width: 992px) {
+                    .Menu-items{
+                        grid-template-columns: repeat(2, 1fr);
+                    }
+                    
+                }
+        @media (max-width:576px) {
+                   .Menu-items{
+                    grid-template-rows: repeat(9,1fr);
+                    grid-template-columns: repeat(1,1fr);
+                }     
+        }      
+    </style>
+</head>
+<body>
+   
+     <header class="hero_sec bg-dark">
+       <nav class="navbar navbar-expand-lg text-light container justify-content-center ">
+            <div class="container">
+                <a class="navbar-brand text-light" href="#" style="font-family: Dancing Script, cursive; font-size: 32px;"><span>Feane</span></a>
+                <button class="navbar-toggler collapsed" type="button" data-bs-toggle="collapse" data-bs-target="#navbarSupportedContent">
+                <span class="navbar-toggler-icon "></span>
+                </button>
+                <div class="collapse navbar-collapse text-center" id="navbarSupportedContent">
+                    <ul class="navbar-nav me-auto mb-2 mb-lg-0 text-light mx-auto justify-content-center">
+                        <li class="nav-item">
+                        <a class="nav-link active text-light"  href="./index.html">HOME</a>
+                        </li>
+                        <li class="nav-item">
+                        <a class="nav-link text-light" href="#">MENU</a>
+                        </li>     
+                        <li class="nav-item">
+                        <a class="nav-link text-light" href="./About.html">ABOUT</a>
+                        </li>
+                        <li class="nav-item">
+                        <a class="nav-link text-light" href="./Book.html">BOOKTABLE</a>
+                        </li>
+                    </ul>
+                    <div class="user_option justify-content-center">
+                       <a class="text-light" href=""><i class="fa-solid fa-user"></i></a>
+                       <a class="text-light" href=""><i class="fa-solid fa-cart-shopping"></i></a>
+                       <a class="text-light" href=""><i class="fa-solid fa-magnifying-glass"></i></a>
+                       <a class="order_online text-light" href="">Order Online</a>
+                    </div> 
+                </div>
+            </div>
+        </nav>
+
+        </header>
+    <section class="Menu-container">
+        <div class="Menu-header">
+            <h2 style="font-family: Dancing Script, cursive; font-weight: bolder; font-size: 45px;">Our Menu</h2>
+        </div>
+        <div class="all-menu">
+            <ul class="nav nav-pills">
+                <li class="nav-item">
+                    <a class="nav-link   " href="#">All</a>
+                </li>
+                <li class="nav-item">
+                    <a class="nav-link " href="#">Burger</a>
+                </li>
+                <li class="nav-item">
+                    <a class="nav-link " href="#">Pizza</a>
+                </li>
+                <li class="nav-item">
+                    <a class="nav-link " a>Pasta</a>
+                </li>
+                <li class="nav-item">
+                    <a class="nav-link " a>Fries</a>
+                </li>
+            </ul>
+        </div>
+
+        <div class="Menu-items">
+            <div class="card" style="max-width: 21rem; cursor: pointer; height: 420px; border: none;">
+                <div class="img-detail" style="border-bottom-left-radius: 45px;border-top-left-radius:15px ;border-top-right-radius: 15px; height: 215px; background-color: #f1f2f3; display: flex; justify-content: center; align-items: center; padding: 25px;">
+                    <img src="./Images/f1.png" class="card-img-top" alt="..." style="width: 80%;max-height: 150px; ">
+                </div>
+                    <div class="card-body " >
+                        <h5 class="card-title">Delicious Pizza</h5>
+                        <p class="card-text">Veniam debitis quaerat officiis quasi cupiditate quo, quisquam velit, magnam voluptatem repellendus sed eaque</p>
+                        <div style="display: flex; justify-content: space-between; align-items: center;">
+                            <span>$20</span>
+                            <a href="#" class="btn btn-warning" style="border-radius: 50%;"><i class="fa-solid fa-cart-shopping" style="color: white;"></i></a>
+                        </div>
+                        
+                    </div>
+                </div> 
+                <div class="card" style="max-width: 21rem; cursor: pointer; height: 420px; border: none;">
+                <div class="img-detail" style="border-bottom-left-radius: 45px;border-top-left-radius:15px ;border-top-right-radius: 15px; height: 215px; background-color: #f1f2f3; display: flex; justify-content: center; align-items: center; padding: 25px;">
+                    <img src="./Images/f2.png" class="card-img-top" alt="..." style="width: 80%;max-height: 150px; ">
+                </div>
+                    <div class="card-body " >
+                        <h5 class="card-title">Delicious Burger</h5>
+                        <p class="card-text">Veniam debitis quaerat officiis quasi cupiditate quo, quisquam velit, magnam voluptatem repellendus sed eaque</p>
+                        <div style="display: flex; justify-content: space-between; align-items: center;">
+                            <span>$15</span>
+                            <a href="#" class="btn btn-warning" style="border-radius: 50%;"><i class="fa-solid fa-cart-shopping" style="color: white;"></i></a>
+                        </div>
+                        
+                    </div>
+                </div> 
+                <div class="card" style="max-width: 21rem; cursor: pointer; height: 420px; border: none;">
+                <div class="img-detail" style="border-bottom-left-radius: 45px;border-top-left-radius:15px ;border-top-right-radius: 15px; height: 215px; background-color: #f1f2f3; display: flex; justify-content: center; align-items: center; padding: 25px;">
+                    <img src="./Images/f3.png" class="card-img-top" alt="..." style="width: 80%;max-height: 150px; ">
+                </div>
+                    <div class="card-body " >
+                        <h5 class="card-title">Delicious Pizza</h5>
+                        <p class="card-text">Veniam debitis quaerat officiis quasi cupiditate quo, quisquam velit, magnam voluptatem repellendus sed eaque</p>
+                        <div style="display: flex; justify-content: space-between; align-items: center;">
+                            <span>$17</span>
+                            <a href="#" class="btn btn-warning" style="border-radius: 50%;"><i class="fa-solid fa-cart-shopping" style="color: white;"></i></a>
+                        </div>
+                        
+                    </div>
+                </div> 
+                <div class="card" style="max-width: 21rem; cursor: pointer; height: 420px; border: none;">
+                <div class="img-detail" style="border-bottom-left-radius: 45px;border-top-left-radius:15px ;border-top-right-radius: 15px; height: 215px; background-color: #f1f2f3; display: flex; justify-content: center; align-items: center; padding: 25px;">
+                    <img src="./Images/f4.png" class="card-img-top" alt="..." style="width: 80%;max-height: 150px; ">
+                </div>
+                    <div class="card-body " >
+                        <h5 class="card-title">Delicious Pasta</h5>
+                        <p class="card-text">Veniam debitis quaerat officiis quasi cupiditate quo, quisquam velit, magnam voluptatem repellendus sed eaque</p>
+                        <div style="display: flex; justify-content: space-between; align-items: center;">
+                            <span>$18</span>
+                            <a href="#" class="btn btn-warning" style="border-radius: 50%;"><i class="fa-solid fa-cart-shopping" style="color: white;"></i></a>
+                        </div>
+                        
+                    </div>
+                </div> 
+                <div class="card" style="max-width: 21rem; cursor: pointer; height: 420px; border: none;">
+                <div class="img-detail" style="border-bottom-left-radius: 45px;border-top-left-radius:15px ;border-top-right-radius: 15px; height: 215px; background-color: #f1f2f3; display: flex; justify-content: center; align-items: center; padding: 25px;">
+                    <img src="./Images/f5.png" class="card-img-top" alt="..." style="width: 80%;max-height: 150px; ">
+                </div>
+                    <div class="card-body " >
+                        <h5 class="card-title">French Fries</h5>
+                        <p class="card-text">Veniam debitis quaerat officiis quasi cupiditate quo, quisquam velit, magnam voluptatem repellendus sed eaque</p>
+                        <div style="display: flex; justify-content: space-between; align-items: center;">
+                            <span>$10</span>
+                            <a href="#" class="btn btn-warning" style="border-radius: 50%;"><i class="fa-solid fa-cart-shopping" style="color: white;"></i></a>
+                        </div>
+                        
+                    </div>
+                </div> 
+                <div class="card" style="max-width: 21rem; cursor: pointer; height: 420px; border: none;">
+                <div class="img-detail" style="border-bottom-left-radius: 45px;border-top-left-radius:15px ;border-top-right-radius: 15px; height: 215px; background-color: #f1f2f3; display: flex; justify-content: center; align-items: center; padding: 25px;">
+                    <img src="./Images/f6.png" class="card-img-top" alt="..." style="width: 80%;max-height: 150px; ">
+                </div>
+                    <div class="card-body " >
+                        <h5 class="card-title">Delicious Pizza</h5>
+                        <p class="card-text">Veniam debitis quaerat officiis quasi cupiditate quo, quisquam velit, magnam voluptatem repellendus sed eaque</p>
+                        <div style="display: flex; justify-content: space-between; align-items: center;">
+                            <span>$15</span>
+                            <a href="#" class="btn btn-warning" style="border-radius: 50%;"><i class="fa-solid fa-cart-shopping" style="color: white;"></i></a>
+                        </div>
+                        
+                    </div>
+                </div> 
+                <div class="card" style="max-width: 21rem; cursor: pointer; height: 420px; border: none;">
+                <div class="img-detail" style="border-bottom-left-radius: 45px;border-top-left-radius:15px ;border-top-right-radius: 15px; height: 215px; background-color: #f1f2f3; display: flex; justify-content: center; align-items: center; padding: 25px;">
+                    <img src="./Images/f7.png" class="card-img-top" alt="..." style="width: 80%;max-height: 150px; ">
+                </div>
+                    <div class="card-body " >
+                        <h5 class="card-title">Tasty Burger</h5>
+                        <p class="card-text">Veniam debitis quaerat officiis quasi cupiditate quo, quisquam velit, magnam voluptatem repellendus sed eaque</p>
+                        <div style="display: flex; justify-content: space-between; align-items: center;">
+                            <span>$12</span>
+                            <a href="#" class="btn btn-warning" style="border-radius: 50%;"><i class="fa-solid fa-cart-shopping" style="color: white;"></i></a>
+                        </div>
+                        
+                    </div>
+                </div> 
+                <div class="card" style="max-width: 21rem; cursor: pointer; height: 420px; border: none;">
+                <div class="img-detail" style="border-bottom-left-radius: 45px;border-top-left-radius:15px ;border-top-right-radius: 15px; height: 215px; background-color: #f1f2f3; display: flex; justify-content: center; align-items: center; padding: 25px;">
+                    <img src="./Images/f8.png" class="card-img-top" alt="..." style="width: 80%;max-height: 150px; ">
+                </div>
+                    <div class="card-body " >
+                        <h5 class="card-title">Tasty Burger</h5>
+                        <p class="card-text">Veniam debitis quaerat officiis quasi cupiditate quo, quisquam velit, magnam voluptatem repellendus sed eaque</p>
+                        <div style="display: flex; justify-content: space-between; align-items: center;">
+                            <span>$14</span>
+                            <a href="#" class="btn btn-warning" style="border-radius: 50%;"><i class="fa-solid fa-cart-shopping" style="color: white;"></i></a>
+                        </div>
+                        
+                    </div>
+                </div> 
+                <div class="card" style="max-width: 21rem; cursor: pointer; height: 420px; border: none;">
+                <div class="img-detail" style="border-bottom-left-radius: 45px;border-top-left-radius:15px ;border-top-right-radius: 15px; height: 215px; background-color: #f1f2f3; display: flex; justify-content: center; align-items: center; padding: 25px;">
+                    <img src="./Images/f9.png" class="card-img-top" alt="..." style="width: 80%;max-height: 150px; ">
+                </div>
+                    <div class="card-body " >
+                        <h5 class="card-title">Delicious Pasta</h5>
+                        <p class="card-text">Veniam debitis quaerat officiis quasi cupiditate quo, quisquam velit, magnam voluptatem repellendus sed eaque</p>
+                        <div style="display: flex; justify-content: space-between; align-items: center;">
+                            <span>$10</span>
+                            <a href="#" class="btn btn-warning" style="border-radius: 50%;"><i class="fa-solid fa-cart-shopping" style="color: white;"></i></a>
+                        </div>
+                        
+                    </div>
+                </div> 
+                
+                
+                
+               
+        </div>
+        <div class="btn" style="background-color: #ffbe33; text-align: center; width: 180px; color: white; border-radius: 45px;padding: 8px;">View More</div>
+    </section>
+    <footer class="Bur-footer" style="background-color: #212529; color: white; overflow-y: hidden;min-height: 60vh; ">
+        <div class="container" style="display: flex; flex-direction: column;align-items: center; justify-content: center; margin-top: 45px; gap: 45px;">
+            <div class="row">
+                <div class="col-md-4 kim" style="display: flex; flex-direction: column; align-items: center; gap: 15px;">
+                    <div class="Headin">
+                        <h4 style="font-family: Dancing Script, cursive; font-size: 30px;">Contact Us</h4>
+                    </div>
+                    <div class="detaill" style="display: flex; flex-direction: column; gap: 15px; align-items: center;">
+                        <a href="#" style="text-decoration: none; color: white; font-size: 20px;"><i class="fa-solid fa-location-dot"></i><span>Location</span></a>
+                        <a href="#" style="text-decoration: none; color: white; font-size: 20px;"><i class="fa-solid fa-phone"></i><span>Call +01 1234567890</span> </a>
+                        <a href="#" style="text-decoration: none; color: white; font-size: 20px;"><i class="fa-solid fa-envelope"></i><span>demo@gmail.com</span></a>
+                    </div>
+                </div>
+                <div class="col-md-4 kim" style="display: flex; flex-direction: column; align-items: center; gap: 15px;">
+                    <div class="Headin">
+                        <h4 style="font-family: Dancing Script, cursive; font-size: 30px;">Feane</h4>
+                    </div>
+                    <p style="font-size: 20px; text-align: center;">Necessary, making this the first true generator on the Internet. It uses a dictionary of over 200 Latin words, combined with</p>
+                    <div class="brand-logos" style="display: flex;">
+                        <a href="#"><i class="fa-brands fa-facebook" style="color: white; font-size: 25px;"></i></a>
+                        <a href="#"><i class="fa-brands fa-square-twitter" style="color: white; font-size: 25px;"></i></a>
+                        <a href="#"><i class="fa-brands fa-linkedin" style="color: white; font-size: 25px;"></i></a>
+                        <a href="#"><i class="fa-brands fa-instagram" style="color: white; font-size: 25px;"></i></a>
+                        <a href="#"><i class="fa-brands fa-pinterest" style="color: white; font-size: 25px;"></i></a>
+                    </div>
+                </div>
+                <div class="col-md-4 kim" style="display: flex; flex-direction: column; align-items: center; gap: 15px;">
+                    
+                        <h4 style="font-family: Dancing Script, cursive; font-size: 30px;">Opening Hours</h4>
+                        <p style="font-size: 20px;">Everyday</p>
+                        <p style="font-size: 20px;">10.00 Am -10.00 Pm</p>
+
+                </div>
+            </div>
+            <div class="footer-info" style="text-align: center; margin: 45px 0;">
+                <p style="font-size: 20px;">&#169; 2026 All rights reserved by Free Html Templeates</p>
+                <p style="font-size: 20px;">&#169; Distributed By ThemeWagon</p>
+            </div>
+        </div>
+    </footer>
+   
+</body>
+<script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.8/dist/js/bootstrap.bundle.min.js"></script>
+</html>

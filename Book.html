@@ -1,0 +1,186 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Feane</title>
+      <link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.8/dist/css/bootstrap.min.css">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/7.0.1/css/all.min.css" integrity="sha512-2SwdPD6INVrV/lHTZbO2nodKhrnDdJK9/kg2XD1r9uGqPo1cUbujc+IYdlYdEErWNu69gVcYgdxlmVmzTWnetw==" crossorigin="anonymous" referrerpolicy="no-referrer" />
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=DM+Sans:ital,opsz,wght@0,9..40,100..1000;1,9..40,100..1000&family=Dancing+Script:wght@400..700&family=Roboto:ital,wght@0,100..900;1,100..900&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/OwlCarousel2/2.3.4/assets/owl.carousel.min.css" />
+    <link rel="stylesheet"href="https://cdnjs.cloudflare.com/ajax/libs/OwlCarousel2/2.3.4/assets/owl.theme.default.min.css" />
+    <style>
+        
+        .body{
+            margin: 0;
+            padding: 0;
+            box-sizing: border-box;
+        }
+        /* .hero_sec{
+            min-height: 100vh;
+            background-image: url(./Images/hero-bg.jpg);
+            background-position: center;
+            background-repeat: no-repeat;
+            background-size: cover;
+        } */
+        .order_online{
+            background-color: #ffbe33;
+            padding: 8px 30px;
+            border-radius: 45px;
+            text-decoration: none;     
+           }
+           .user_option{
+            display: flex;
+            gap: 25px;
+            align-items: center;
+           }
+           .navbar-toggler{
+                background-color: white;
+           }
+
+           /* #navbarSupportedContent{
+            text-align: center;
+            gap: 0;
+           } */
+           #navbarSupportedContent ul li a:hover{
+            background-color: #ffbe33;
+           }
+           .user_option a i:hover{
+            color: #ffbe33;
+           }
+           .navbar-brand span:hover{
+            color: #ffbe33;
+           }
+           .order_online:hover{
+            background-color: #ffbe33a5;
+           }
+
+      
+                .about-section{
+                    background-color: #212529;
+                    color: white;
+                }
+
+            
+    </style>
+</head>
+<body>
+   
+     <header class="hero_sec bg-dark">
+       <nav class="navbar navbar-expand-lg text-light container justify-content-center ">
+            <div class="container">
+                <a class="navbar-brand text-light" href="#" style="font-family: Dancing Script, cursive; font-size: 32px;"><span>Feane</span></a>
+                <button class="navbar-toggler collapsed" type="button" data-bs-toggle="collapse" data-bs-target="#navbarSupportedContent">
+                <span class="navbar-toggler-icon "></span>
+                </button>
+                <div class="collapse navbar-collapse text-center" id="navbarSupportedContent">
+                    <ul class="navbar-nav me-auto mb-2 mb-lg-0 text-light mx-auto justify-content-center">
+                        <li class="nav-item">
+                        <a class="nav-link active text-light"  href="./index.html">HOME</a>
+                        </li>
+                        <li class="nav-item">
+                        <a class="nav-link text-light" href="./Menu.html">MENU</a>
+                        </li>     
+                        <li class="nav-item">
+                        <a class="nav-link text-light" href="./About.html">ABOUT</a>
+                        </li>
+                        <li class="nav-item">
+                        <a class="nav-link text-light" href="./Book.html">BOOKTABLE</a>
+                        </li>
+                    </ul>
+                    <div class="user_option justify-content-center">
+                       <a class="text-light" href=""><i class="fa-solid fa-user"></i></a>
+                       <a class="text-light" href=""><i class="fa-solid fa-cart-shopping"></i></a>
+                       <a class="text-light" href=""><i class="fa-solid fa-magnifying-glass"></i></a>
+                       <a class="order_online text-light" href="">Order Online</a>
+                    </div> 
+                </div>
+            </div>
+        </nav>
+    </header>
+    <section class="Book-table" style="margin: 120px 0;">
+        <div class="container" >
+             <div class="heading-book mb-3" style="display: flex;">
+                <h2 style="font-family: Dancing Script, cursive; font-size: 45px; font-weight: bolder;">Book A Table</h2>
+             </div>
+             <div class="row" style="margin: 45px 0;">
+                <div class="col-md-6">
+                    <form action="">
+                        <div class="mb-4">
+                            <input type="text" class="form-control" placeholder="Your Name">
+                        </div>
+                        <div class="mb-4">
+                            <input type="text" class="form-control" placeholder="Phone Number">
+                        </div>
+                        <div class="mb-4" >
+                            <input type="email" class="form-control" placeholder="Email" >
+                        </div>
+                        <div class="mb-4">
+                            <select class="form-select" aria-label="Default select example">
+                                <option selected>How many members?</option>
+                                <option value="1">One</option>
+                                <option value="2">Two</option>
+                                <option value="3">Three</option>
+                                <option value="4">Four</option>
+                                <option value="5">Five</option>
+                            </select>
+                        </div>
+                        <div class="mb-4">
+                            <input type="date" class="form-control">
+                        </div>
+                        <div class="btn" style="background-color: #ffbe33; text-align: center; width: 180px; color: white; border-radius: 45px;padding: 8px;">Read More</div>
+                    </form>
+                </div>
+                <div class="col-md-6">
+                    <iframe src="https://www.google.com/maps/embed?pb=!1m18!1m12!1m3!1d1644.9259554052614!2d72.78415288458606!3d21.20188222331087!2m3!1f0!2f0!3f0!3m2!1i1024!2i768!4f13.1!3m3!1m2!1s0x3be04d7bf1126813%3A0xf094b7f0b9bed088!2sEasySkill%20Career%20Academy%20-%20Adajan!5e0!3m2!1sen!2sin!4v1774084145156!5m2!1sen!2sin" width="80%" min-width="320px" height="350" style="border:0;" allowfullscreen="" loading="lazy" referrerpolicy="no-referrer-when-downgrade"></iframe>
+                </div>
+                
+             </div>
+        </div>
+       </section> 
+    <footer class="Bur-footer" style="background-color: #212529; color: white; overflow-y: hidden;min-height: 60vh; ">
+        <div class="container" style="display: flex; flex-direction: column;align-items: center; justify-content: center; margin-top: 45px; gap: 45px;">
+            <div class="row">
+                <div class="col-md-4 kim" style="display: flex; flex-direction: column; align-items: center; gap: 15px;">
+                    <div class="Headin">
+                        <h4 style="font-family: Dancing Script, cursive; font-size: 30px;">Contact Us</h4>
+                    </div>
+                    <div class="detaill" style="display: flex; flex-direction: column; gap: 15px; align-items: center;">
+                        <a href="#" style="text-decoration: none; color: white; font-size: 20px;"><i class="fa-solid fa-location-dot"></i><span>Location</span></a>
+                        <a href="#" style="text-decoration: none; color: white; font-size: 20px;"><i class="fa-solid fa-phone"></i><span>Call +01 1234567890</span> </a>
+                        <a href="#" style="text-decoration: none; color: white; font-size: 20px;"><i class="fa-solid fa-envelope"></i><span>demo@gmail.com</span></a>
+                    </div>
+                </div>
+                <div class="col-md-4 kim" style="display: flex; flex-direction: column; align-items: center; gap: 15px;">
+                    <div class="Headin">
+                        <h4 style="font-family: Dancing Script, cursive; font-size: 30px;">Feane</h4>
+                    </div>
+                    <p style="font-size: 20px; text-align: center;">Necessary, making this the first true generator on the Internet. It uses a dictionary of over 200 Latin words, combined with</p>
+                    <div class="brand-logos" style="display: flex;">
+                        <a href="#"><i class="fa-brands fa-facebook" style="color: white; font-size: 25px;"></i></a>
+                        <a href="#"><i class="fa-brands fa-square-twitter" style="color: white; font-size: 25px;"></i></a>
+                        <a href="#"><i class="fa-brands fa-linkedin" style="color: white; font-size: 25px;"></i></a>
+                        <a href="#"><i class="fa-brands fa-instagram" style="color: white; font-size: 25px;"></i></a>
+                        <a href="#"><i class="fa-brands fa-pinterest" style="color: white; font-size: 25px;"></i></a>
+                    </div>
+                </div>
+                <div class="col-md-4 kim" style="display: flex; flex-direction: column; align-items: center; gap: 15px;">
+                    
+                        <h4 style="font-family: Dancing Script, cursive; font-size: 30px;">Opening Hours</h4>
+                        <p style="font-size: 20px;">Everyday</p>
+                        <p style="font-size: 20px;">10.00 Am -10.00 Pm</p>
+
+                </div>
+            </div>
+            <div class="footer-info" style="text-align: center; margin: 45px 0;">
+                <p style="font-size: 20px;">&#169; 2026 All rights reserved by Free Html Templeates</p>
+                <p style="font-size: 20px;">&#169; Distributed By ThemeWagon</p>
+            </div>
+        </div>
+    </footer>
+   
+</body>
+<script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.8/dist/js/bootstrap.bundle.min.js"></script>
+</html>
